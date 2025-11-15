@@ -1,0 +1,519 @@
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.pdb
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.Development.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.endpoints.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.exe
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.deps.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.runtimeconfig.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Core.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Identity.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Humanizer.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Mono.TextTemplating.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.ClientModel.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.CodeDom.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Convention.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Hosting.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Runtime.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.TypedParts.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Drawing.Common.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Memory.Data.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Permissions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.AssemblyReference.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.GeneratedMSBuildEditorConfig.editorconfig
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfoInputs.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfo.cs
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.CoreCompileInputs.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cs
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\scopedcss\bundle\BookStoreWebApi.styles.css
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.development.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStor.DD50EAE2.Up2Date
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\refint\BookStoreWebApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.pdb
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.genruntimeconfig.cache
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\ref\BookStoreWebApi.dll
+G:\USEFULL\.NET\Language Integrated Query - LINQ  الاستعلامات المتكاملة\Exp\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.runtime.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.Development.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.runtime.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.endpoints.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.exe
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.deps.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.runtimeconfig.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.pdb
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Core.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Identity.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Humanizer.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.ClientModel.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.CodeDom.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Memory.Data.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.AssemblyReference.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfoInputs.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfo.cs
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.CoreCompileInputs.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cs
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\scopedcss\bundle\BookStoreWebApi.styles.css
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.development.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStor.DD50EAE2.Up2Date
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\refint\BookStoreWebApi.dll
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.pdb
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.genruntimeconfig.cache
+D:\00 companey\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\ref\BookStoreWebApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.endpoints.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\appsettings.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.staticwebassets.runtime.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.exe
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.deps.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.runtimeconfig.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\BookStoreWebApi.pdb
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Humanizer.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.AssemblyReference.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfoInputs.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.AssemblyInfo.cs
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.csproj.CoreCompileInputs.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\scopedcss\bundle\BookStoreWebApi.styles.css
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStor.DD50EAE2.Up2Date
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\refint\BookStoreWebApi.dll
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.pdb
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\BookStoreWebApi.genruntimeconfig.cache
+C:\Users\AIO\Desktop\BookStoreWebApi\BookStoreWebApi\obj\Debug\net9.0\ref\BookStoreWebApi.dll
